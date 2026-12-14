@@ -103,18 +103,3 @@ CloudTransfer utilizes an event-driven microservice architecture built on **Java
    * Real-time telemetry of active RabbitMQ queues, Brain/Muscle node health, multi-cloud distribution ratios, and Polygon transaction hashes.
 
 ---
-
-## 🚀 Project Status & Roadmap
-
-### ✅ Completed
-- [x] Microservice separation (`Brain` and `Muscle` Spring Boot services) integrated via RabbitMQ.
-- [x] ChaCha20 encryption pipeline and SHA-256 chunk hashing verification.
-- [x] Dynamic multi-cloud upload integration for Google Drive and Dropbox APIs.
-- [x] Initial blockchain smart contract verification using test keys on Polygon Amoy.
-- [x] Core HTML/JS transfer prototype with live SHA-256 calculation.
-
-### 🚧 In Progress & Upcoming
-- [ ] **Full Product Landing Page & Transfer UI:** Expand frontend to capture sender/recipient emails, custom messages, expiration settings, and full scrollable documentation.
-- [ ] **2D Workflow Visualizer:** Interactive visual diagram illustrating live chunking, encryption, and multi-cloud routing.
-- [ ] **Contributor & Admin Dashboards:** Dedicated UI views for volunteer OAuth onboarding and blockchain audit inspection.
-- [ ] **End-to-End Load & Benchmark Testing:** Continuous multi-cloud stress testing with live API keys and concurrent transfers.
